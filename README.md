@@ -37,7 +37,7 @@
       </summary>
     </ul>
   </div>
-  <img src="https://counter.katomegumi.net/get/@:Cennepal" alt=":CennepalCounter" />
+  <img src="https://count.getloli.com/@:Cennepal?name=%3ACennepal&theme=miku&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt=":CennepalCounter" />
 </div>
 <div id="toc">
   <ul style="list-style: none">
