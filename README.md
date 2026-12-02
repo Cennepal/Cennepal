@@ -1,40 +1,13 @@
-<div id="toc">
-  <ul style="list-style: none">
-    <summary>
-      <h1><b>Hi ඞ! My name is Cenn and I'm a professional angular hater from germany.</b></h1>
-      <hr />
-    </summary>
-  </ul>
-</div>
-<div align="left">
-  <div id="toc">
-    <ul style="list-style: none">
-      <summary>
-        <h2><b>POV: You see me in my most caffeinated state</b></h2>
-      </summary>
-    </ul>
-  </div>
-  <img height="180" src="https://files.cennepal.net/file/K2OkyElirhvz.gif"  />
-</div>
-<div align="left">
-  <div id="toc">
-    <ul style="list-style: none">
-      <summary>
-        <hr />
-        <h2 align="left"><b>Amount of visits to my abode in the ether:</b></h2>
-      </summary>
-    </ul>
-  </div>
-  <img src="https://count.getloli.com/@:Cennepal?name=%3ACennepal&theme=miku&padding=7&offset=0&align=top&scale=0.5&pixelated=0&darkmode=0" alt=":CennepalCounter" />
-</div>
-<div id="toc">
-  <ul style="list-style: none">
-    <summary>
-      <hr />
-      <h2 align="left"><b>Languages and technologies I have an abusive relationship with:</b></h2>
-    </summary>
-  </ul>
-</div>
+<h1><b>Hi ඞ! My name is Cenn and I'm a professional angular hater from germany.</b></h1>
+
+<h2><b>POV: You see me in my most caffeinated state</b></h2>
+<img height="180" src="https://files.cennepal.net/file/K2OkyElirhvz.gif"  />
+
+<h2 align="left"><b>Amount of visits to my abode in the ether:</b></h2>
+<img src="https://count.getloli.com/@:Cennepal?name=%3ACennepal&theme=miku&padding=7&offset=0&align=top&scale=0.5&pixelated=0&darkmode=0" alt=":CennepalCounter" />
+
+<h2 align="left"><b>Languages and technologies I have an abusive relationship with:</b></h2>
+
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
   <img width="12" />
